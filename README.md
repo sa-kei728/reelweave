@@ -1,29 +1,45 @@
-# <Project Name>
+# reelweave
 
 [日本語](README.ja.md)
 
-> One sentence: what this project does and who it is for.
+A set of tools for making videos that people want to watch out of recordings. Each feature has its own repository, so that they can be used alone or together.
 
-## Overview
+> We are roughly settling the requirements. There is no code yet.
 
-Describe the problem this project solves and its main features.
+This repository has the overall architecture, the record of decisions, and the combinations of versions to use. The part that calls the features in order and makes one video is built here too.
 
-## Getting Started
+- [Overall architecture](docs/architecture.md) (Japanese only)
+- [Roadmap](docs/roadmap.md) (Japanese only)
+- [Record of decisions](docs/decisions/0001-repositories.md) (Japanese only)
 
-### Prerequisites
+## Repositories
 
-- List what must be installed first. For general development tools, see [docs/tools.md](docs/tools.md).
+| Repository | Role | How it is built |
+|---|---|---|
+| reelweave | overall architecture, structure, and the part that connects | our own |
+| [reelweave-core](https://github.com/sa-kei728/reelweave-core) | shared foundation | partly a wrapper of FFmpeg |
+| [reelweave-signals](https://github.com/sa-kei728/reelweave-signals) | analysis of signals | our own. Transcription is a wrapper of an existing tool |
+| [reelweave-cut](https://github.com/sa-kei728/reelweave-cut) | cuts | our own |
+| [reelweave-script](https://github.com/sa-kei728/reelweave-script) | scripts | a wrapper of Claude Code |
+| [reelweave-voice](https://github.com/sa-kei728/reelweave-voice) | tuning of the voice | a wrapper of VOICEVOX |
+| [reelweave-screen](https://github.com/sa-kei728/reelweave-screen) | layout and compositing | layout and effects are our own. Compositing is a wrapper of FFmpeg |
+| [reelweave-encode](https://github.com/sa-kei728/reelweave-encode) | encoding | a wrapper of FFmpeg |
+| [reelweave-ddr](https://github.com/sa-kei728/reelweave-ddr) | the part for DDR | our own |
+| [reelweave-pokemon](https://github.com/sa-kei728/reelweave-pokemon) | the part for Pokémon | our own |
+| [reelweave-research](https://github.com/sa-kei728/reelweave-research) | research, know-how, and plans | mostly documents |
 
-### Setup
+## Required in this repository (rough draft)
 
-```sh
-# Commands to install and run the project
-```
+1. Decide the order and the role of the scenes to show (the structure), in a form that a person can correct.
+2. Call the features in order, and keep the data in between.
+3. Record the combinations of versions of the features that were confirmed to work.
+
+How to decide the structure is left open. We decide after seeing the plan and a sample made by hand. If the same way works for DDR and Pokémon, it becomes a feature of its own.
 
 ## Development
 
 ```sh
-# Commands to build, test, and lint
+python3 scripts/check_docs.py
 ```
 
 Instructions for coding agents are in [AGENTS.md](AGENTS.md).
@@ -34,8 +50,11 @@ Instructions for coding agents are in [AGENTS.md](AGENTS.md).
 - [Agent harness](docs/harness.md)
 - [Rules of development and maintenance](docs/rules.md)
 - [Security policy](SECURITY.md)
-- [Using this template](docs/template-usage.md) (delete after setup)
 
-## License
+## License and rights
 
-State the license, or that the project is not licensed for reuse.
+The license is not decided yet. You may read the contents, but reuse is not permitted.
+
+The rights to the names DanceDanceRevolution and BEMANI, and to their games, music, and images, belong to their respective owners, such as Konami Digital Entertainment. The rights to the name Pokémon, and to its games, music, and images, belong to their respective owners. Recordings, music, and images of games are not put into this repository.
+
+The names of other products and services written here, and the rights to them, belong to their respective owners. This project is unofficial, and has no connection with any of them.
