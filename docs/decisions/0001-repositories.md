@@ -20,6 +20,8 @@
 - 基本をパッケージインストールにすること。
 - 進め方の順番と、時間の上限。
 
+下の2つは、2026-12-30に[coreのD-2](https://github.com/sa-kei728/reelweave-core/blob/main/docs/decisions/D-2.md)で決まりました。
+
 ## stepreelから持ってくる学び
 
 - 見る人と価値を決める前に、部品を作り込まない。

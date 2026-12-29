@@ -28,6 +28,15 @@ This repository has the overall architecture, the record of decisions, and the c
 | [reelweave-pokemon](https://github.com/sa-kei728/reelweave-pokemon) | the part for Pokémon | our own |
 | [reelweave-research](https://github.com/sa-kei728/reelweave-research) | research, know-how, and plans | mostly documents |
 
+## Data passed on
+
+The structure is made in this repository.
+
+- **Takes:** signals, the plan, and the results of the checks
+- **Gives:** the structure (the order of the scenes, their roles, what to tell, and the grounds)
+
+The data between all features is in the [form of the data](https://github.com/sa-kei728/reelweave-core/blob/main/docs/data.md) of reelweave-core.
+
 ## Required in this repository (rough draft)
 
 1. Decide the order and the role of the scenes to show (the structure), in a form that a person can correct.
